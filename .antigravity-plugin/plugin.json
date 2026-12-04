@@ -1,0 +1,17 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cake",
+  "displayName": "CAKE",
+  "description": "Shop CAKE from Antigravity: search the CAKE catalog with your member pricing and CAKE Cards, shown as a visual product grid.",
+  "version": "0.1.0",
+  "suggestedPrompts": [
+    "Find me gifts for my mom under $200 on CAKE",
+    "What's new in shoes on CAKE this month?",
+    "Where do my CAKE Cards go furthest?"
+  ],
+  "author": { "name": "CAKE", "url": "https://cakemembers.com" },
+  "homepage": "https://cakemembers.com",
+  "repository": "https://github.com/cakemembers/agent-plugin",
+  "license": "MIT",
+  "keywords": ["cake", "shopping", "fashion", "search"]
+}

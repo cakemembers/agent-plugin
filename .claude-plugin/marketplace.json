@@ -1,0 +1,11 @@
+{
+  "name": "cake",
+  "owner": { "name": "CAKE", "url": "https://cakemembers.com" },
+  "plugins": [
+    {
+      "name": "cake",
+      "source": "./",
+      "description": "Search and shop the CAKE catalog with member pricing, shown as a visual product grid."
+    }
+  ]
+}

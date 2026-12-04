@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cake": {
+      "type": "http",
+      "url": "https://cakemembers.com/mcp"
+    }
+  }
+}
