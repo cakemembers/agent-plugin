@@ -1,6 +1,6 @@
 ---
 name: cake-search
-description: How to search and recommend products from CAKE, a members-only shopping community, with the CAKE MCP tools. Use whenever a CAKE member asks to find, shop for, or get ideas for clothing, shoes, bags, jewelry, beauty, home or gifts ("find me a dress for a winter wedding", "gifts for mom under $200", "what's new from Khaite", "build me a Malibu dinner look"), or asks about their CAKE Cards, member prices or what a brand offers on CAKE.
+description: How to search and recommend products from CAKE, a members-only shopping community, with the CAKE MCP tools. Use whenever a CAKE member asks to find, shop for, or get ideas for clothing, shoes, bags, jewelry, beauty, home or gifts ("find me a dress for a winter wedding", "gifts for mom under $200", "what's new from Khaite", "build me a Malibu dinner look"), or asks where their CAKE Cards go furthest. For how CAKE Cards, the wallet and member pricing work, use the cake-membership skill.
 license: MIT
 ---
 
@@ -95,6 +95,9 @@ dinner, under $300"})`.
   candles, fine jewelry and beauty sets do well.
 - Talk like CAKE: warm, confident and brief. Call shoppers "members". Say "CAKE
   Card", never "coupon". Never invent stock, sizes or prices.
+
+How CAKE Cards, minimum spend, Insider Status and the wallet work, and where to
+send a member with a problem: the `cake-membership` skill.
 
 More: [references/catalog-map.md](references/catalog-map.md) has category values
 and collection slugs. [references/examples.md](references/examples.md) has worked

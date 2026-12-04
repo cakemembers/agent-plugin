@@ -3,11 +3,12 @@
   "name": "cake",
   "displayName": "CAKE",
   "description": "Shop CAKE from Antigravity: search the CAKE catalog with your member pricing and CAKE Cards, shown as a visual product grid.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "suggestedPrompts": [
     "Find me gifts for my mom under $200 on CAKE",
     "What's new in shoes on CAKE this month?",
-    "Where do my CAKE Cards go furthest?"
+    "Where do my CAKE Cards go furthest?",
+    "How do CAKE Cards and minimum spend work?"
   ],
   "author": { "name": "CAKE", "url": "https://cakemembers.com" },
   "homepage": "https://cakemembers.com",
