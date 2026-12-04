@@ -24,7 +24,9 @@ One repo, two skills, one MCP server, packaged for every host:
 | All of them | `skills/cake-search/`, `skills/cake-membership/` |
 
 Every host connects to `https://cakemembers.com/mcp` and signs you in with
-your CAKE account through OAuth. No API key is needed. The server acts only as
+your CAKE account through OAuth. No API key is needed. **It works for paid
+CAKE members with an active membership**; Guest accounts and lapsed
+memberships are refused with a message saying how to upgrade or renew. The server acts only as
 you and is read-only.
 
 ## Install

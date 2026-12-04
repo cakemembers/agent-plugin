@@ -99,6 +99,9 @@ minimum spend or an exclusion. That is expected.
   shows the hotCAKE price where it applies.
 - **Perks.** Other benefits in the wallet: extra codes, gifts with purchase,
   welcome gifts, events and early access. Perks don't use wallet slots.
+- **Who can use this connector.** Only paid members with an active
+  membership. If the server refuses a Guest or a lapsed account, relay its
+  message: they can upgrade or renew at cakemembers.com, then reconnect.
 - **Guests.** Some people hold a free Guest account. They have fewer wallet
   slots, and some brands are for members only. They can upgrade to a full
   membership on cakemembers.com.
